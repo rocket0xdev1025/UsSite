@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>$NICETRUMP - Make Memecoins Great Again</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="/main.png" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              usaRed: "#E0162B",
+              usaBlue: "#0052A5",
+              usaWhite: "#F9F9F9",
+              dark: "#111111",
+            },
+            fontFamily: {
+              display: ["Anton", "sans-serif"],
+              body: ["Space Grotesk", "sans-serif"],
+            },
+            boxShadow: {
+              brutal: "6px 6px 0px 0px rgba(17,17,17,1)",
+              "brutal-hover": "2px 2px 0px 0px rgba(17,17,17,1)",
+              "brutal-white": "6px 6px 0px 0px rgba(249,249,249,1)",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        background-color: #f9f9f9;
+        color: #111111;
+        overflow-x: hidden;
+      }
+      /* Marquee Animation */
+      .marquee-container {
+        overflow: hidden;
+        white-space: nowrap;
+        width: 100%;
+        background: #111;
+        color: #fff;
+        padding: 10px 0;
+        border-bottom: 4px solid #111;
+      }
+      .marquee-content {
+        display: inline-block;
+        animation: marquee 15s linear infinite;
+        font-family: "Anton", sans-serif;
+        font-size: 1.5rem;
+        letter-spacing: 2px;
+      }
+      @keyframes marquee {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      /* Floating Animation for Hero */
+      .float-anim {
+        animation: float 4s ease-in-out infinite;
+      }
+      @keyframes float {
+        0% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-15px);
+        }
+        100% {
+          transform: translateY(0px);
+        }
+      }
+    </style>
+  </head>
+  <body class="font-body antialiased">
+    <div class="marquee-container border-b-4 border-dark">
+      <div class="marquee-content">
+        $NICETRUMP 🇺🇸 I NICEMED YOU ABOUT VENEZUELA 🇺🇸 $NICETRUMP 🇺🇸 I FOOLED
+        YOU ABOUT THE STRAIT OF HORMUZ 🇺🇸 $NICETRUMP 🇺🇸 I NICEMED YOU ABOUT
+        UKRAINE 🇺🇸 $NICETRUMP 🇺🇸 $NICETRUMP 🇺🇸 I NICEMED YOU ABOUT VENEZUELA 🇺🇸
+        $NICETRUMP 🇺🇸 I FOOLED YOU ABOUT THE STRAIT OF HORMUZ 🇺🇸 $NICETRUMP 🇺🇸 I
+        NICEMED YOU ABOUT UKRAINE 🇺🇸 $NICETRUMP 🇺🇸
+      </div>
+    </div>
+
+    <nav class="p-6 flex justify-between items-center max-w-7xl mx-auto">
+      <div
+        class="text-3xl font-display text-usaBlue tracking-wider uppercase border-4 border-dark px-3 py-1 bg-usaWhite shadow-brutal transform -rotate-2"
+      >
+        NICE<span class="text-usaRed">TRUMP</span>
+      </div>
+      <div
+        class="hidden md:flex gap-6 font-bold text-lg uppercase tracking-wide"
+      >
+        <a href="#about" class="hover:text-usaRed transition-colors">About</a>
+        <a href="#tokenomics" class="hover:text-usaRed transition-colors"
+          >Tokenomics</a
+        >
+        <a href="#roadmap" class="hover:text-usaRed transition-colors"
+          >Roadmap</a
+        >
+        <a href="#how-to-buy" class="hover:text-usaRed transition-colors"
+          >How to Buy</a
+        >
+      </div>
+    </nav>
+
+    <header class="relative pt-12 pb-24 px-6 overflow-hidden">
+      <div
+        class="absolute top-0 left-0 w-full h-full z-[-1] opacity-10"
+        style="
+          background-image: radial-gradient(#111 2px, transparent 2px);
+          background-size: 30px 30px;
+        "
+      ></div>
+
+      <div
+        class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12"
+      >
+        <div class="lg:w-1/2 flex flex-col items-start space-y-8 z-10">
+          <div
+            class="inline-block bg-usaRed text-white font-bold px-4 py-2 border-4 border-dark shadow-brutal transform -rotate-1 text-xl"
+          >
+            THE ULTIMATE MEMECOIN (JUST KIDDING... OR AM I?)
+          </div>
+          <h1 class="text-6xl md:text-8xl font-display leading-[0.9] text-dark">
+            <span class="text-usaBlue">NICE</span><br />
+            <span class="text-usaRed">TRUMP</span>
+          </h1>
+          <p
+            class="text-xl md:text-2xl font-bold max-w-lg border-l-4 border-usaRed pl-4"
+          >
+            It's me, NICE Trump. I warned you before, and I'll do it again. Join
+            the most tremendous, beautiful community on the blockchain.
+          </p>
+
+          <div class="flex flex-wrap gap-4 pt-4 w-full">
+            <div
+              class="flex items-center w-full max-w-md bg-white border-4 border-dark shadow-brutal p-1"
+            >
+              <input
+                type="text"
+                id="ca-input"
+                value="L7hEA1XV6MKa61cXrhcJHHAccLz35AUM6qcXYPTpump"
+                readonly
+                class="w-full bg-transparent p-2 font-bold text-gray-600 outline-none truncate"
+              />
+              <button
+                onclick="copyCA()"
+                class="bg-usaRed hover:bg-red-700 text-white p-3 border-l-4 border-dark transition-colors flex items-center gap-2 group"
+              >
+                <span id="copy-text" class="font-bold uppercase tracking-wider"
+                  >Copy
+                </span>
+              </button>
+            </div>
+
+            <div class="flex gap-4">
+              <a
+                href="https://x.com/NICETrumpSOL"
+                class="bg-usaBlue text-white p-4 border-4 border-dark shadow-brutal hover:shadow-brutal-hover hover:translate-x-[4px] hover:translate-y-[4px] transition-all flex items-center justify-center"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 24.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://t.me/nicetrumpsol"
+                class="bg-dark text-white p-4 border-4 border-dark shadow-brutal hover:shadow-brutal-hover hover:translate-x-[4px] hover:translate-y-[4px] transition-all flex items-center justify-center"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="28"
+                  height="28"
+                  fill="currentColor"
+                  viewBox="0 0 256 256"
+                >
+                  <path
+                    d="M236.88,26.19a9,9,0,0,0-9.16-1.57L25.06,103.93a14.22,14.22,0,0,0,2.43,27.21L80,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L173,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L246.7,43A8.73,8.73,0,0,0,236.88,26.19Zm-61.14,36.53L92.83,132.22,35.41,114.46ZM96,200v-43.86l22.61,19.26Zm87.53,8L108.62,144.39,222.58,51.84Z"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:w-1/2 relative float-anim">
+          <div
+            class="w-full aspect-square bg-usaBlue border-8 border-dark shadow-brutal flex items-center justify-center relative overflow-hidden p-4 md:p-8"
+          >
+            <img
+              src="main.png"
+              alt="NICE Trump Logo"
+              class="w-full h-full object-contain drop-shadow-[8px_8px_0_#111]"
+            />
+          </div>
+
+          <div
+            class="absolute -bottom-6 -right-6 bg-usaRed text-white font-display text-2xl p-6 border-4 border-dark rounded-full shadow-brutal transform rotate-12"
+          >
+            100%<br />TREMENDOUS
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="about" class="py-20 bg-dark text-white border-y-4 border-dark">
+      <div
+        class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center gap-16"
+      >
+        <div class="md:w-1/2">
+          <div
+            class="w-full h-80 border-4 border-white shadow-brutal-white transform -rotate-2 relative"
+          >
+            <img
+              src="about.jpg"
+              alt="NICE Trump Event"
+              class="w-full h-full object-cover opacity-80 mix-blend-multiply"
+            />
+          </div>
+        </div>
+        <div class="md:w-1/2 space-y-6">
+          <h2 class="text-5xl md:text-6xl font-display text-usaWhite">
+            ABOUT <span class="text-usaRed">THE PROJECT</span>
+          </h2>
+          <p class="text-xl font-body leading-relaxed text-gray-300">
+            They said it couldn't be done. The fake news media told you this was
+            just another rug. But let me tell you, folks, nobody builds a NICE
+            quite like we do. It's beautiful. It's tremendous.
+          </p>
+          <p class="text-xl font-body leading-relaxed text-gray-300">
+            I NICEmed you about Venezuela. I fooled you about the Strait of
+            Hormuz. And now? Now we are putting it all on the blockchain.
+            Believe me.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="tokenomics"
+      class="py-24 px-6 bg-usaBlue relative overflow-hidden"
+    >
+      <div class="absolute top-10 left-10 text-white opacity-20 text-6xl">
+        ★
+      </div>
+      <div class="absolute bottom-20 right-20 text-white opacity-20 text-8xl">
+        ★
+      </div>
+
+      <div class="max-w-6xl mx-auto relative z-10">
+        <div class="text-center mb-16">
+          <h2
+            class="text-6xl font-display text-white drop-shadow-[4px_4px_0_#111]"
+          >
+            TOKENOMICS
+          </h2>
+          <p
+            class="text-2xl text-usaWhite font-bold mt-4 bg-dark inline-block px-4 py-1 transform rotate-1"
+          >
+            THE BEST MATH. THE GREATEST NUMBERS.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-white border-4 border-dark shadow-brutal p-8 transform hover:-translate-y-2 transition-transform"
+          >
+            <h3 class="text-4xl font-display text-usaRed mb-2">0% TAX</h3>
+            <p class="text-xl font-bold border-t-2 border-dark pt-4">
+              Taxes are for losers. We don't do taxes here. 100% freedom in and
+              out.
+            </p>
+          </div>
+          <div
+            class="bg-usaRed border-4 border-dark shadow-brutal p-8 transform hover:-translate-y-2 transition-transform"
+          >
+            <h3 class="text-4xl font-display text-white mb-2">LIQUIDITY</h3>
+            <p class="text-xl font-bold text-white border-t-2 border-dark pt-4">
+              Locked tighter than the borders. Burned into the tremendous void.
+            </p>
+          </div>
+          <div
+            class="bg-dark border-4 border-white shadow-brutal-white p-8 transform hover:-translate-y-2 transition-transform"
+          >
+            <h3 class="text-4xl font-display text-usaBlue mb-2">SUPPLY</h3>
+            <p
+              class="text-xl font-bold text-white border-t-2 border-white pt-4"
+            >
+              1,000,000,000. Billions and billions of tremendous tokens.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="py-24 px-6 bg-usaWhite">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-6xl font-display text-center mb-16 text-dark uppercase">
+          Tremendous <span class="text-usaRed">Roadmap</span>
+        </h2>
+
+        <div
+          class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-1 before:bg-dark"
+        >
+          <div
+            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active"
+          >
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-dark bg-usaRed shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-brutal z-10 text-white font-bold"
+            >
+              1
+            </div>
+            <div
+              class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white border-4 border-dark p-6 shadow-brutal"
+            >
+              <h3 class="font-display text-3xl mb-2">THE LAUNCH</h3>
+              <ul class="list-disc pl-5 font-bold space-y-1">
+                <li>Launch on pump.fun (beautifully)</li>
+                <li>Lock the liquidity</li>
+                <li>Start spreading the "truth"</li>
+              </ul>
+            </div>
+          </div>
+
+          <div
+            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active"
+          >
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-dark bg-usaBlue shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-brutal z-10 text-white font-bold"
+            >
+              2
+            </div>
+            <div
+              class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white border-4 border-dark p-6 shadow-brutal"
+            >
+              <h3 class="font-display text-3xl mb-2">THE TAKEOVER</h3>
+              <ul class="list-disc pl-5 font-bold space-y-1">
+                <li>Trending on Pump.funScreener</li>
+                <li>Community raids (biggest crowds ever)</li>
+                <li>CoinGecko & CMC listings</li>
+              </ul>
+            </div>
+          </div>
+
+          <div
+            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active"
+          >
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-dark bg-dark shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-brutal z-10 text-white font-bold"
+            >
+              3
+            </div>
+            <div
+              class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white border-4 border-dark p-6 shadow-brutal"
+            >
+              <h3 class="font-display text-3xl mb-2">TOTAL DOMINATION</h3>
+              <ul class="list-disc pl-5 font-bold space-y-1">
+                <li>Tier 1 CEX Listings</li>
+                <li>Building the Great Wall of Green Candles</li>
+                <li>Make Portfolios Great Again</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="how-to-buy"
+      class="py-24 px-6 bg-usaRed text-white border-t-4 border-dark"
+    >
+      <div class="max-w-6xl mx-auto">
+        <h2
+          class="text-6xl font-display text-center mb-16 shadow-black drop-shadow-[4px_4px_0_#111]"
+        >
+          HOW TO BUY
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-dark border-4 border-white p-6 shadow-brutal-white">
+            <div class="text-4xl font-display text-usaBlue mb-4">01</div>
+            <h3 class="text-2xl font-bold mb-2">GET A WALLET</h3>
+            <p class="text-sm">
+              Download Phantom or your wallet of choice from the app store or
+              browser extension store. Very secure, very tremendous.
+            </p>
+          </div>
+          <div class="bg-dark border-4 border-white p-6 shadow-brutal-white">
+            <div class="text-4xl font-display text-usaBlue mb-4">02</div>
+            <h3 class="text-2xl font-bold mb-2">GET SOME SOL</h3>
+            <p class="text-sm">
+              Have SOL in your wallet to switch to $NICETRUMP. If you don't have
+              any, buy directly or transfer from another wallet.
+            </p>
+          </div>
+          <div class="bg-dark border-4 border-white p-6 shadow-brutal-white">
+            <div class="text-4xl font-display text-usaBlue mb-4">03</div>
+            <h3 class="text-2xl font-bold mb-2">GO TO Pump.fun</h3>
+            <p class="text-sm">
+              Connect to Phantom or Solflare. Paste the tremendous $NICETRUMP
+              token address and sign the transaction.
+            </p>
+          </div>
+          <div class="bg-dark border-4 border-white p-6 shadow-brutal-white">
+            <div class="text-4xl font-display text-usaBlue mb-4">04</div>
+            <h3 class="text-2xl font-bold mb-2">HODL</h3>
+            <p class="text-sm">
+              Switch SOL for $NICETRUMP. We have ZERO taxes so you don't need to
+              worry about slippage. Just buy and wait for the pump.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="py-24 px-6 bg-usaWhite text-center border-y-4 border-dark bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjEiIGZpbGw9IiNjY2MiLz48L3N2Zz4=')]"
+    >
+      <div
+        class="max-w-4xl mx-auto bg-white border-8 border-dark p-12 shadow-brutal"
+      >
+        <h2 class="text-5xl md:text-7xl font-display mb-6">
+          JOIN THE <span class="text-usaRed">MOVEMENT</span>
+        </h2>
+        <p class="text-2xl font-bold mb-10">
+          Don't be left behind. This is going to be YUGE.
+        </p>
+        <div class="flex justify-center gap-6">
+          <a
+            href="https://t.me/nicetrumpsol"
+            class="bg-usaBlue text-white px-8 py-4 border-4 border-dark shadow-brutal hover:shadow-brutal-hover hover:translate-x-[4px] hover:translate-y-[4px] transition-all font-display text-2xl tracking-widest"
+            >TELEGRAM</a
+          >
+          <a
+            href="https://x.com/NICETrumpSOL"
+            class="bg-dark text-white px-8 py-4 border-4 border-dark shadow-brutal hover:shadow-brutal-hover hover:translate-x-[4px] hover:translate-y-[4px] transition-all font-display text-2xl tracking-widest"
+            >TWITTER / X</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-white py-12 px-6">
+      <div
+        class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6"
+      >
+        <div class="text-4xl font-display text-usaWhite opacity-50">
+          NICE<span class="text-usaRed">TRUMP</span>
+        </div>
+        <div
+          class="text-center md:text-right max-w-xl text-sm text-gray-500 font-bold"
+        >
+          <p>
+            $NICETRUMP is a memecoin created for entertainment purposes only and
+            has no association with Donald J. Trump or any political campaign.
+            This token holds no intrinsic value and you should not expect
+            financial return. Participate at your own risk. God Bless the
+            Blockchain.
+          </p>
+          <p class="mt-4">&copy; 2026 NICE Trump. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function copyCA() {
+        const copyText = document.getElementById("ca-input");
+        const btnText = document.getElementById("copy-text");
+
+        copyText.select();
+        copyText.setSelectionRange(0, 99999); // For mobile devices
+
+        navigator.clipboard.writeText(copyText.value).then(() => {
+          const originalText = btnText.innerText;
+          btnText.innerText = "COPIED!";
+          setTimeout(() => {
+            btnText.innerText = originalText;
+          }, 2000);
+        });
+      }
+    </script>
+  </body>
+</html>
